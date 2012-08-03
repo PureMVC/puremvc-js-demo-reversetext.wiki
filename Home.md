@@ -8,7 +8,7 @@ This simple demo shows the most common actors and collaborations found in a Pure
 Production - [Version 1.1](https://github.com/PureMVC/puremvc-js-demo-reversetext/blob/master/version.txt)
 
 ## Platforms / Technologies
-* JavaScript 1.5, DOM
+* [JavaScript](http://en.wikipedia.org/wiki/JavaScript)
 * [Bootstrap Base CSS](http://twitter.github.com/bootstrap/base-css.html)
 
 ## Features 
