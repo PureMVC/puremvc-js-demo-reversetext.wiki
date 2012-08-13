@@ -16,11 +16,11 @@ Production - [Version 1.1](https://github.com/PureMVC/puremvc-js-demo-reversetex
 
 ## Features 
 Demonstrated are how to...
-* Use an Facade to initialize and startup a PureMVC core.
-Prepare the Model, View, and Controller regions of the PureMVC core using MacroCommand and SimpleCommands.
+* Use a framework Facade instance to initialize and startup a PureMVC core.
+* Prepare the Model, View, and Controller regions of the PureMVC core using MacroCommand and SimpleCommands.
 * Use an Mediator to forward user input from view components on to other parts of a PureMVC core for processing.
 * Use business logic in a SimpleCommand that both updates data in an Proxy and conditionally notifies an Mediator with information about the process.
-Store data in an Proxy, and have the Proxy notify the rest of the core when that data is changed.
+* Store data in an Proxy, and have the Proxy notify the rest of the core when that data is changed.
 Have an Mediator show interest in certain Notifications and handle them by updating its view component.
 * Internet Explorer is not supported by this demo. In order to bring you a demo that shows only PureMVC and the DOM with no other interference or abstractions, we decided to support only on W3C compliant browsers.
 Twitter's Bootstrap is used only for its Base CSS, to make it look pretty.
