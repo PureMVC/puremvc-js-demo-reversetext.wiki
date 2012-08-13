@@ -4,6 +4,9 @@ This simple demo shows the most common actors and collaborations found in a Pure
 * [Live Demo](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/demos/JS/Demo_JS_ReverseText/native/&desc=PureMVC%20JavaScript%20Demo:%20Reverse%20Text)
 * [Discussion](http://forums.puremvc.org/index.php?topic=2008.0)
 
+## Screenshot
+![PureMVC JavaScript Demo: Reverse Text](http://puremvc.org/pages/images/screenshots/PureMVC-Shot-JS-ReverseText.png)
+
 ## Status
 Production - [Version 1.1](https://github.com/PureMVC/puremvc-js-demo-reversetext/blob/master/version.txt)
 
