@@ -7,7 +7,7 @@ The pseudo-classes are written in PureMVC's optional built-in style.
 * [Discussion](http://forums.puremvc.org/index.php?topic=2008.0)
 
 ## Screenshot
-![PureMVC JavaScript Demo: Reverse Text](http://puremvc.org/pages/images/screenshots/PureMVC-Shot-JS-ReverseText.png)
+![PureMVC JavaScript Demo: Reverse Text](http://puremvc.org/pages/images/screenshots/PureMVC-Shot-JS-ReverseText.png?github)
 
 ## Status
 Production - [Version 1.1](https://github.com/PureMVC/puremvc-js-demo-reversetext/blob/master/version.txt)
