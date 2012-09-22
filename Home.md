@@ -1,6 +1,8 @@
 ## [PureMVC](http://puremvc.github.com/) [JavaScript](https://github.com/PureMVC/puremvc-js-multicore-framework/wiki) Demo - Reverse Text
 This simple demo shows the most common actors and collaborations found in a PureMVC application. A form allows you to enter text, click a button and have the text reversed and displayed in another text box. A check box allows you to have your text reversed continuously as you type. Finally, when the text in the input box is the same as the text after reversal, the output text box's label changes to indicate that a palindrome was detected.
 
+The pseudo-classes are written in the PureMVC built-in style.
+
 * [Live Demo](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/demos/JS/Demo_JS_ReverseText/native/&desc=PureMVC%20JavaScript%20Demo:%20Reverse%20Text)
 * [Discussion](http://forums.puremvc.org/index.php?topic=2008.0)
 
